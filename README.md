@@ -1,62 +1,25 @@
-# WorkCashBank
+# 💰 WorkCashBank
 
-Projeto de banco digital criado com **React + Vite**, voltado para demonstração de funcionalidades básicas de contas e transações, com identidade profissional (Azul / Preto / Cinza).
-
----
-
-## Estrutura do Projeto
-
-- `src/`
-  - `components/` → componentes React reutilizáveis (CardConta, CardTransacao, Navbar, Footer)
-  - `pages/` → páginas principais (Dashboard)
-  - `styles/` → CSS global e específico
-  - `services/` → serviços e lógica de backend (mock)
-  - `assets/` → imagens e ícones
-- `public/` → arquivos estáticos
-- `package.json` → dependências e scripts
-- `README.md` → documentação do projeto
+O **WorkCashBank** é uma aplicação Full Stack que simula um banco digital, permitindo a criação de contas e a realização de operações financeiras como depósitos, saques e transferências. O projeto foi desenvolvido com foco em boas práticas de arquitetura, organização de código e integração entre frontend e backend.
 
 ---
 
-## Scripts principais
+## 🚀 Tecnologias Utilizadas
 
-| Comando | Função |
-|---------|-------|
-| `npm install` | Instala dependências do projeto |
-| `npm run dev` | Roda servidor de desenvolvimento |
-| `npm run build` | Gera versão de produção |
+### 🔹 Frontend
+- Vite
+- TypeScript
+- HTML5 e CSS3
+- Fetch API para consumo de serviços REST
+
+### 🔹 Backend
+- Java 21
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- Banco de dados H2 (para desenvolvimento)
+- Maven
 
 ---
 
-## Preview do Dashboard
-
-- Cards de conta mostrando saldo
-- Transações recentes listadas
-- Layout clean, Azul / Preto / Cinza, profissional
-- Modular e pronto para expansão
-
----
-
-## Comandos Bash úteis
-
-```bash
-# Entrar na pasta do projeto
-cd /c/workcashbank
-
-# Abrir projeto no VS Code Insiders
-code-insiders .
-
-# Rodar o servidor de desenvolvimento
-npm run dev
-
-# Instalar dependências
-npm install
-
-# Criar novo componente
-touch src/components/NomeDoComponente.jsx
-
-# Criar nova página
-touch src/pages/NomeDaPagina.jsx
-
-# Criar novo arquivo de estilo
-touch src/styles/arquivo.css
+## 📁 Estrutura do Projeto
